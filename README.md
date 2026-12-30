@@ -73,3 +73,8 @@ harn connector test . --provider microsoft_365
 ```
 
 The smoke tests use Harn HTTP mocks and do not call Microsoft APIs.
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
